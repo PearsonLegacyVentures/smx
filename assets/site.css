@@ -156,3 +156,7 @@ body:has(.booking-prices) .floating-book{display:none!important}
 body:has(.booking-prices) .floating-book{display:none!important}
 .booking-price-option a:focus-visible,.booking-price-option a:hover{outline:2px solid #368b7c;outline-offset:2px}
 @media(max-width:760px){.booking-prices .booking-price-option .btn{min-width:116px;text-align:center}}
+
+/* Accessible button contrast in informational booking sections */
+.prose .btn-dark,.sidebar .btn-dark{color:#fff!important}
+.prose .btn-dark:focus-visible,.sidebar .btn-dark:focus-visible{outline:3px solid #3a9587;outline-offset:3px}
